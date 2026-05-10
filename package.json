@@ -1,0 +1,33 @@
+{
+  "name": "playwright-zephyr-junit-reporter",
+  "version": "1.0.0",
+  "description": "Playwright reporter that imports JUnit test results to Zephyr Squad (Zephyr for Jira Cloud) via the Test Automation API",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "@playwright/test": ">=1.0.0"
+  },
+  "keywords": [
+    "playwright",
+    "zephyr",
+    "zephyr-squad",
+    "zephyr-for-jira",
+    "junit",
+    "reporter",
+    "test-automation"
+  ],
+  "author": "abautu@gmail.com",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.2",
+    "typescript": "^6.0.3"
+  }
+}
